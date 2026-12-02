@@ -166,6 +166,15 @@
   {{ end }}
   {{ end }}
 
+  {{ with .invited }}
+  <h3 class="subhead">Invited Talks</h3>
+  <ul class="compact-list">
+    {{ range . }}
+    <li>&ldquo;{{ .title }}&rdquo; — {{ .venue }} <span class="meta">{{ .date }}</span></li>
+    {{ end }}
+  </ul>
+  {{ end }}
+  
   {{ with .service }}
   <h3 class="subhead">Conference Service</h3>
   <ul class="compact-list">
