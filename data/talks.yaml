@@ -1,9 +1,18 @@
+invited:
+- title: Sports Betting, Athletic Training, and Ethics
+  venue: Delaware Athletic Trainers' Association Annual Meeting, UD STAR Campus, Newark, DE
+  date: November 2026
+- title: Prediction Markets and Financial Wellness
+  venue: DCIIA Academic Forum, Goldman Sachs, New York, NY
+  date: November 2026
 presentations:
 - paper: Can Work-from-Home Reduce Gender Gaps in Labor Supply?
   venues:
   - venue: ASSA Annual Meeting, Washington, DC (scheduled)
     date: January 2027
-  - venue: Southern Economic Association 96th Annual Meeting, Houston, TX (scheduled)
+  - venue: Southern Economic Association 96th Annual Meeting, Houston, TX  
+    date: November 2026
+  - venue: Economics Department Seminar, University of Delaware
     date: November 2026
   - venue: Western Economic Association International Annual Conference, Denver
     date: June 2026
@@ -30,7 +39,8 @@ leadership:
   year: 2025–present
 - role: President, UD Turkish American Student Association
   year: 2023–2024
-- role: Peer Mentor, MEPI Student Leaders Program
+- role: Peer Mentor, MEPI Student Leaders Program (U.S. Department of State), University of
+    Delaware
   year: '2024'
 refereeing:
-- journal: Journal of Gambling Studies
+- journal: Journal of Gambling Studies, Journal of Behavioral and Experimental Finance
